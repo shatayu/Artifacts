@@ -480,7 +480,7 @@ const MANIFEST = JSON.stringify({
 // caches on activate. Pages and artifact HTML use stale-while-revalidate;
 // /artifacts/:id/query (POST) is always passed through to the network because
 // the SQL results need to be live.
-const CACHE_VERSION = "v1";
+const CACHE_VERSION = "v2";
 const SERVICE_WORKER = `
 const CACHE = "artifacts-${CACHE_VERSION}";
 const STATIC = ["/icon.png", "/manifest.webmanifest"];
